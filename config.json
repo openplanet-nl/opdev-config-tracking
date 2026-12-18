@@ -181,14 +181,6 @@
         "id": "HUDPicker",
         "reason": "Update required",
         "version": "2.4.0"
-      },
-      {
-        "id": "BetterRoomManager",
-        "reason": "Temporarily disabled while we investigate a crash issue. For updates, see the Openplanet Discord."
-      },
-      {
-        "id": "SignLibrary",
-        "reason": "Temporarily disabled while we investigate a crash issue. For updates, see the Openplanet Discord."
       }
     ],
     "cp": [
